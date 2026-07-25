@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title> personal profile </title>
+    <meta name="description" content="personal profile">
+</head>
+
+<body bgcolor="#f8f9fa">
+    <header>
+        <h1 style="text-align: center;">Personal Profile</h1>
+    </header>
+    <section>
+        <h2>Introduce yourself</h2>
+        <form method="post">
+            <label for="Name">
+                Name</label>
+            <input id="Name" name="User Name" type="text" required autofocus>
+            <br>
+            <br>
+            <label for="ma"> major </label>
+            <input id="ma" type="text" name="major" required placeholder="what is your major">
+            <br>
+            <br>
+            <label for="Gmail">
+                Gmail
+            </label>
+            <input id="Gmail" type="email" name="email" required>
+            <br>
+            <br>
+            <label for="tel">phone</label>
+            <input id="tel" type="tel" required placeholder="your phone" name="phone" maxlength="11" minlength="11">
+            <br>
+            <br>
+            <label for="color">favorite color</label>
+            <input id="color" type="color" name="color" required>
+            <label for="date">age</label>
+            <input id="date" type="date" required>
+            <br>
+            <br>
+            <input id="windows" type="radio" name="os" value="windows">
+            <label for="windows">windows</label>
+            
+             <input id="mac" type="radio" name="os" value="mac">
+            <label for="mac">mac</label>
+            
+             <input id="liunx" type="radio" name="os" value="liunx">
+            <label for="liunx">liunx</label>
+            
+            <input id="android" type="radio" name="os" value="android">
+            <label for="android">android</label>
+            <br><br>
+            <label for="hbb"> choose hobby</label>
+           <select  name="hobby" id="hbb"> 
+           <optgroup label="sport">
+            <option value="1">football</option>
+            <option value="2">volley ball</option>
+            <option value="3">Basketball</option>
+            </optgroup>
+            <optgroup label="fitness sport">
+            <option value="4">Running</option>
+            <option value="5">Bodybuilding</option>
+            <option value="6">Boxing</option>
+            </optgroup>
+            </select>
+            <br><br>
+             <div>
+            <label for="conutry">your conutry</label>
+             <select  name="conutry" id="conutry"> 
+           <optgroup label="Africa">
+            <option value="1">Egypt</option>
+            <option value="2">Morocco</option>
+            </optgroup>
+            <optgroup label="Asia">
+            <option value="3">saudi Arabia</option>
+            <option value="4">japan</option>
+            </optgroup>
+            <optgroup label="Europe">
+            <option value="5">france</option>
+            <option value="6">italy</option>
+            </select>
+            </div>
+            <br>
+            <br>
+              <input id="male" type="radio" name="me" value="me" required>
+            <label for="male">male</label>
+             <input id="famale" type="radio" name="me" value="fme">
+            <label for="famale">famale</label>
+            <br><br>
+            <input type="submit" value="start">
+            <input type="reset">
+        </form>
+    </section>
+
+</body>
+
+</html>
